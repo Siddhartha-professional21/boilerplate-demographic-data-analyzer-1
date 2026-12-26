@@ -99,7 +99,7 @@ def calculate_demographic_data(print_data=True):
         (df['salary'] == '>50K')
     ]['occupation'].value_counts().idxmax()
 
-    # DO NOT MODIFY BELOW THIS LINE
+    
 
     if print_data:
         print("Number of each race:\n", race_count)
